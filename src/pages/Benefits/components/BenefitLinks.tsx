@@ -6,7 +6,7 @@ export const benefitPoints = [
   "Compound weave structure",
   "Built  in  graphical editor  for  Dobby weave",
   "Weave editing tools",
-  "Cut,Copy,Paste,Select,Undo,Redo, Miirror,Rotate, Invert and Duplicate of the weave",
+  "Cut, Copy, Paste, Select, Undo, Redo, Mirror, Rotate, Invert and Duplicate of the weave",
   "Provision of repeat mode to reproduce the patterns in repetition to maintain a uniform design",
   "Provision to create patterns based on your selected design automatically",
   "Provision to view reverse, mirror and invert the weaves",
@@ -43,7 +43,7 @@ const BenefitLinks = () => {
         </h2>
 
         <p className="text-center text-lg text-gray-600 max-w-3xl mx-auto mb-12">
-          Dobby
+          Best In Class Dobby Software
         </p>
 
 
